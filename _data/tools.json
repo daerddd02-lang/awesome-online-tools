@@ -855,4 +855,13 @@
     "pricing": "Freemium",
     "url": "https://www.truedraftcad.com/"
   }
+,
+  {
+    "category": "Home/Construction",
+    "description": "Free fence calculator for posts, panels, pickets, concrete and total material cost for any fence length and height.",
+    "featured": false,
+    "name": "Fence Calculator Online",
+    "pricing": "Free",
+    "url": "https://fencecalculatoronline.com/"
+  }
 ]
