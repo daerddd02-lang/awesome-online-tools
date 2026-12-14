@@ -854,5 +854,13 @@
     "name": "TrueDraft CAD",
     "pricing": "Freemium",
     "url": "https://www.truedraftcad.com/"
+  },
+  {
+    "category": "Exam Tools",
+    "description": "Calculate weighted grades, final grade needed and GPA with categories, weights and drop lowest scores easily online.",
+    "featured": false,
+    "name": "Weighted Grade Calculator Online",
+    "pricing": "Free",
+    "url": "https://weightedgradecalculatoronline.com/"
   }
 ]
